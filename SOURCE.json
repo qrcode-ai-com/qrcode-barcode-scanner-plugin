@@ -2,7 +2,7 @@
   "schema": "qrscan-agent-plugin-stage/1",
   "engine": {
     "repository": "https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust",
-    "revision": "4c3bc9e9cfb79a7d286c03954163b7d02b01d864"
+    "revision": "c3cfd74b63fc9a8cc023b6769436e6bb6654c72c"
   },
   "repository": "https://github.com/qrcode-ai-com/qrcode-barcode-scanner-plugin",
   "files": {
@@ -14,14 +14,19 @@
     ".junie-extension/marketplace.json": "9a8c1cd982c678b46d0dc814c2e4138e17ce80396c492882d3c89b8123c71032",
     ".mcp.json": "d0003d27829e436843b05efad44bd16ff209add27c6fb7ee2e54afff92340d44",
     "LICENSE": "f4d433b564117e27b6aaf8f2902f2200368f57bb2d8286129c2f1774c000295a",
-    "README.md": "5c9f746ef236df29d23d2b653069be4e58132d05da388a954f048a34c53a3964",
+    "README.md": "6efc73dd2d24795a04d88611c011b7a0267cdec0226459397ee5e0139a9efb39",
+    "assets/amp/barcode.webp": "72ef03b6b316d57406c92db3542c491fd87473bd59b75bb054c7d419f11482fb",
+    "assets/amp/expected.json": "4d4c301689afd2bbd5933bf4b490707cfdfb5d29c459575d9e4c1142ed9e612c",
+    "assets/amp/mixed.webp": "8f1d1e4c0808a7967ae6fc6537d1bc597ceeaa76a3ef26eea1a69717eacb240e",
+    "assets/amp/parcel-replay.gif": "1b82a1e2a994e908610eee8cd5253b347a852fc82e0651927416119f191a96d2",
+    "assets/amp/qr.webp": "80d9df348fe53c9c6dbd977b9da0e897ce4a50570a28efb825d8e9f46185d25a",
     "assets/logo.svg": "c1472699a206b74f66476bd53a8849d40c422ff5716b7bf690bdbc7c7c7598f4",
     "gemini-extension.json": "73782b33e6e34c76d941cbc4ab9cbd31ef6de6df89960c90427dde0320a00115",
     "goose/qrscan-extension.yaml": "d698a12abd78216a26d33a0f47cd201f8921a7e5a5b63ef4c0d9d386ca018159",
     "junie/qrcode-barcode-scanner/extension.json": "aaebca5312c1824f91f99f9532e64c51c40b5e2d85c508b006a520c6b710ac22",
     "junie/qrcode-barcode-scanner/mcp/.mcp.json": "d10ea01f3db46e051136d11729d74293232d98cab00e63e5f737caff5bd6a7e6",
     "junie/qrcode-barcode-scanner/skills/qrcode-barcode-scanner/LICENSE": "f4d433b564117e27b6aaf8f2902f2200368f57bb2d8286129c2f1774c000295a",
-    "junie/qrcode-barcode-scanner/skills/qrcode-barcode-scanner/README.md": "4f4046660284e0e19b86833916f9840322ceb7b3842f5296ec4e882548c220b4",
+    "junie/qrcode-barcode-scanner/skills/qrcode-barcode-scanner/README.md": "a1be63e86dcf319368f143ef280cba6a8917e1529b8ff7bc9a1fb8ae0df662fb",
     "junie/qrcode-barcode-scanner/skills/qrcode-barcode-scanner/SKILL.md": "61f7a52ef3c1d52d2f12b05832bea9ac1ce9db613ea9f5e5808d65496a921883",
     "junie/qrcode-barcode-scanner/skills/qrcode-barcode-scanner/scripts/scan.mjs": "8ab0cb0887c8a505827ef568ba90f8ea42256a4bd27234f26a26f9468bb570c5",
     "junie/qrcode-barcode-scanner/skills/qrcode-barcode-scanner/scripts/test.mjs": "037ff8954275cd32fed7c70a68ca7e9e8ae9d99e00858aff4d6220627e76e3e5",
@@ -34,7 +39,7 @@
     "plugin.json": "6c4a945f53655d792fe6944131f99e4a13419d9afb2e426f6f7b6bfb77422e8e",
     "rules/qrcode-barcode-scanner.mdc": "401cdba5c9d2f9a566899b9342fdaf47ae31f5b40327d8577c7934276a7376bf",
     "skills/qrcode-barcode-scanner/LICENSE": "f4d433b564117e27b6aaf8f2902f2200368f57bb2d8286129c2f1774c000295a",
-    "skills/qrcode-barcode-scanner/README.md": "4f4046660284e0e19b86833916f9840322ceb7b3842f5296ec4e882548c220b4",
+    "skills/qrcode-barcode-scanner/README.md": "a1be63e86dcf319368f143ef280cba6a8917e1529b8ff7bc9a1fb8ae0df662fb",
     "skills/qrcode-barcode-scanner/SKILL.md": "61f7a52ef3c1d52d2f12b05832bea9ac1ce9db613ea9f5e5808d65496a921883",
     "skills/qrcode-barcode-scanner/scripts/scan.mjs": "8ab0cb0887c8a505827ef568ba90f8ea42256a4bd27234f26a26f9468bb570c5",
     "skills/qrcode-barcode-scanner/scripts/test.mjs": "037ff8954275cd32fed7c70a68ca7e9e8ae9d99e00858aff4d6220627e76e3e5"
