@@ -2,7 +2,7 @@
   "schema": "qrscan-agent-plugin-stage/1",
   "engine": {
     "repository": "https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust",
-    "revision": "86c74143baa2ef67e6a04e020a5452c8b28ab892"
+    "revision": "baf18c79b1dd4d8dfcbc4584602396ae4d96a8aa"
   },
   "repository": "https://github.com/qrcode-ai-com/qrcode-barcode-scanner-plugin",
   "files": {
@@ -23,7 +23,7 @@
     "assets/amp/qr.webp": "80d9df348fe53c9c6dbd977b9da0e897ce4a50570a28efb825d8e9f46185d25a",
     "assets/examples/basil-and-limes.webp": "c015fa03c81d450141ffd05adfbd766dac6167513bc0dcd537a9b6585791a6e0",
     "assets/logo.svg": "c1472699a206b74f66476bd53a8849d40c422ff5716b7bf690bdbc7c7c7598f4",
-    "claude-directory/.claude-plugin/plugin.json": "536daca48b17d911231686de25febdacdad3a1c2f9999c77f65620d46e092394",
+    "claude-directory/.claude-plugin/plugin.json": "3b2ebaf00466a88795372f847813658ae9a3201e285600b29be0cccc1fe8a6f1",
     "claude-directory/LICENSE": "f4d433b564117e27b6aaf8f2902f2200368f57bb2d8286129c2f1774c000295a",
     "claude-directory/README.md": "d83312b1eee3641f6a4250731e9af3655061f7bcc847bb0a4b7156fe47f00e05",
     "claude-directory/assets/logo.svg": "c1472699a206b74f66476bd53a8849d40c422ff5716b7bf690bdbc7c7c7598f4",
