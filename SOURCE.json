@@ -2,7 +2,7 @@
   "schema": "qrscan-agent-plugin-stage/1",
   "engine": {
     "repository": "https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust",
-    "revision": "baf18c79b1dd4d8dfcbc4584602396ae4d96a8aa"
+    "revision": "88d42b2b084ed850f775caa94a067696e678b253"
   },
   "repository": "https://github.com/qrcode-ai-com/qrcode-barcode-scanner-plugin",
   "files": {
@@ -15,7 +15,7 @@
     ".junie-extension/marketplace.json": "f8b276fde2400aa445b2a76b70427fdc0acd7df2fa798bf97b81929f92f11cfb",
     ".mcp.json": "e06bced24753e9b13830aba64b8c598062751fb2c869efba11122f32d972cd4a",
     "LICENSE": "f4d433b564117e27b6aaf8f2902f2200368f57bb2d8286129c2f1774c000295a",
-    "README.md": "d8ea5c3fd537c6abd3cd3b781cc1a6ac0989e520b95d143bbc5fdbee9bd948ac",
+    "README.md": "8bb86e44b6043f9a5986b8350bb5efe0b123c629b18a5bde84500c38b0ccd4b0",
     "assets/amp/barcode.webp": "72ef03b6b316d57406c92db3542c491fd87473bd59b75bb054c7d419f11482fb",
     "assets/amp/expected.json": "4d4c301689afd2bbd5933bf4b490707cfdfb5d29c459575d9e4c1142ed9e612c",
     "assets/amp/mixed.webp": "8f1d1e4c0808a7967ae6fc6537d1bc597ceeaa76a3ef26eea1a69717eacb240e",
