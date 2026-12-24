@@ -2,7 +2,7 @@
   "schema": "qrscan-agent-plugin-stage/1",
   "engine": {
     "repository": "https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust",
-    "revision": "21d6eb1ddeb755514fd2cd2d2f359065f20cde9b"
+    "revision": "b2edc1726dbb2dbd2a20c4a07f329fa971e01e14"
   },
   "repository": "https://github.com/qrcode-ai-com/qrcode-barcode-scanner-plugin",
   "files": {
@@ -15,12 +15,9 @@
     ".junie-extension/marketplace.json": "f8b276fde2400aa445b2a76b70427fdc0acd7df2fa798bf97b81929f92f11cfb",
     ".mcp.json": "e06bced24753e9b13830aba64b8c598062751fb2c869efba11122f32d972cd4a",
     "LICENSE": "f4d433b564117e27b6aaf8f2902f2200368f57bb2d8286129c2f1774c000295a",
-    "README.md": "b152509946f2dc897b6d382475180d2e668cfdbc4284daab16512b4ed3cb3800",
-    "assets/amp/barcode.webp": "72ef03b6b316d57406c92db3542c491fd87473bd59b75bb054c7d419f11482fb",
-    "assets/amp/expected.json": "4d4c301689afd2bbd5933bf4b490707cfdfb5d29c459575d9e4c1142ed9e612c",
-    "assets/amp/mixed.webp": "8f1d1e4c0808a7967ae6fc6537d1bc597ceeaa76a3ef26eea1a69717eacb240e",
+    "README.md": "19c15343167712e79ee1129cfe345c795e3e7fc1d5ec9655307b2643100c06e3",
+    "assets/amp/expected.json": "09a883c54006c0307ad6520cf4bdca38412ba9c164c94302251c46ca166dc662",
     "assets/amp/parcel-replay.gif": "1b82a1e2a994e908610eee8cd5253b347a852fc82e0651927416119f191a96d2",
-    "assets/amp/qr.webp": "80d9df348fe53c9c6dbd977b9da0e897ce4a50570a28efb825d8e9f46185d25a",
     "assets/examples/basil-and-limes.webp": "c015fa03c81d450141ffd05adfbd766dac6167513bc0dcd537a9b6585791a6e0",
     "assets/logo.svg": "c1472699a206b74f66476bd53a8849d40c422ff5716b7bf690bdbc7c7c7598f4",
     "claude-directory/.claude-plugin/plugin.json": "3b2ebaf00466a88795372f847813658ae9a3201e285600b29be0cccc1fe8a6f1",
