@@ -20,7 +20,7 @@ Nothing to configure and no key to paste. The first start downloads the scanner 
 
 ## Three things to ask
 
-**Read every code of a photo.** Save
+**Read every code of a picture.** Save
 [market.jpg](https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/main/docs/assets/scenes/market.jpg),
 the picture above, in your project and ask:
 
@@ -71,7 +71,7 @@ By default the server reads the pictures of the open project only. To let it rea
 a server of your own that names it, with the absolute path in place of this example:
 
 ```sh
-agy mcp add -e QRSCAN_MCP_ALLOWED_DIRECTORIES=/absolute/path/to/pictures qrscan -- npx --yes --ignore-scripts @qrcode-ai-com/qrcode-barcode-scanner-mcp@0.4.2
+agy mcp add -e QRSCAN_MCP_ALLOWED_DIRECTORIES=/absolute/path/to/pictures qrscan -- npx --yes --ignore-scripts @qrcode-ai-com/qrcode-barcode-scanner-mcp@0.4.3
 ```
 
 `agy mcp list` shows it, and `agy mcp remove qrscan` removes it.

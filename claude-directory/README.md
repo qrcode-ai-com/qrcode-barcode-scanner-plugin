@@ -9,8 +9,8 @@ needs no account and no API key.
 
 ## Three things to ask
 
-1. **Read every code of a photo.** "Read every code in market.jpg. Give the format
-   and the exact text of each one." For the photo above, Claude answers with five
+1. **Read every code of a picture.** "Read every code in market.jpg. Give the format
+   and the exact text of each one." For the picture above, Claude answers with five
    values:
 
    | Format | Exact text |
@@ -37,7 +37,7 @@ project, and asks for your permission as for any command:
 
 1. `npm install` of
    [`@qrcode-ai-com/qrcode-barcode-scanner`](https://www.npmjs.com/package/@qrcode-ai-com/qrcode-barcode-scanner)
-   at the exact version 0.14.2, once per project, about 4 MB from the public npm
+   at the exact version 0.15.0, once per project, about 4 MB from the public npm
    registry. Install scripts are switched off. The files go in
    `.qrcode-barcode-scanner-runtime`, a folder you can delete at any time.
 2. `node`, which reads the picture you named and prints the codes.
@@ -84,6 +84,6 @@ command:
   [terms](https://qrcode-ai-com.github.io/terms/)
 
 The plugin is under the MIT License. The scanner it installs is
-`MIT AND Apache-2.0`, because it holds the GS1 Barcode Syntax Dictionary.
+`MIT AND Apache-2.0 AND ISC`, because it holds the GS1 Barcode Syntax Dictionary.
 QR Code AI is the name of the product at
 [qrcode-ai.com](https://qrcode-ai.com/en-US). It is not made or endorsed by Anthropic.

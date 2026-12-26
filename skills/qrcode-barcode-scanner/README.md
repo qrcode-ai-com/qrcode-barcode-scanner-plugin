@@ -53,10 +53,10 @@ checks a printed product code.
 
 > Check this QR code before I print it. Will phones read it well?
 
-Try it on this [photo of a market table](https://raw.githubusercontent.com/qrcode-ai-com/qrcode-barcode-scanner-rust/main/docs/assets/scenes/market.jpg), which holds five codes:
+Try it on this [sample picture of a market table](https://raw.githubusercontent.com/qrcode-ai-com/qrcode-barcode-scanner-rust/main/docs/assets/scenes/market.jpg), which holds five codes:
 
 <p align="center">
-  <a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/main/docs/assets/scenes/README.md"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/qrcode-ai-com/qrcode-barcode-scanner-rust/main/docs/assets/brand/five-codes-dark.jpg?v=c7f0a8f02ed0"><img src="https://raw.githubusercontent.com/qrcode-ai-com/qrcode-barcode-scanner-rust/main/docs/assets/brand/five-codes-light.jpg?v=49a6a7bb0f1f" alt="A market table photographed from above and the five codes the scanner read in it: a QR code, a Data Matrix, an Aztec code, an EAN-13 and a Code 128" width="100%"></picture></a>
+  <a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/main/docs/assets/scenes/README.md"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/qrcode-ai-com/qrcode-barcode-scanner-rust/main/docs/assets/brand/five-codes-dark.jpg?v=c7f0a8f02ed0"><img src="https://raw.githubusercontent.com/qrcode-ai-com/qrcode-barcode-scanner-rust/main/docs/assets/brand/five-codes-light.jpg?v=49a6a7bb0f1f" alt="A market table seen from above and the five codes the scanner read in it: a QR code, a Data Matrix, an Aztec code, an EAN-13 and a Code 128" width="100%"></picture></a>
 </p>
 
 | Format | Text |
@@ -77,7 +77,7 @@ one small Node.js program. You can run that program without an agent. In your
 project, with the folder where the skill was installed:
 
 ```sh
-npm install --prefix .qrcode-barcode-scanner-runtime --ignore-scripts --no-audit --no-fund --save-exact @qrcode-ai-com/qrcode-barcode-scanner@0.14.2
+npm install --prefix .qrcode-barcode-scanner-runtime --ignore-scripts --no-audit --no-fund --save-exact @qrcode-ai-com/qrcode-barcode-scanner@0.15.0
 curl -fsSLO --no-clobber https://raw.githubusercontent.com/qrcode-ai-com/qrcode-barcode-scanner-rust/main/docs/assets/scenes/market.jpg
 node .agents/skills/qrcode-barcode-scanner/scripts/scan.mjs --engine-root .qrcode-barcode-scanner-runtime --profile full --budget-ms 10000 -- market.jpg
 ```
@@ -99,7 +99,7 @@ SHA-256 of the same file on npm. A project that arrives with another
 takes less time, and `--profile frame` is for camera frames and gives no score. When
 `trace.budget_exhausted` is `true`, the 10 seconds of `--budget-ms 10000` ran out and a
 code may be missing: `0` removes the limit. The
-[report reference](https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/v0.14.2/spec/01-report.md)
+[report reference](https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/v0.15.0/spec/01-report.md)
 describes every field.
 
 <!-- qrcode-ai-readme-actions:v2 -->
@@ -141,7 +141,7 @@ How do I give my AI agent this skill, and how does it read the codes of an image
 | The first scan cannot install the engine | The agent needs Node.js 22 or later, and the npm registry once. |
 
 The [guide](https://qrcode-ai-com.gitbook.io/qrcode-barcode-scanner) shows what makes a
-code hard to read, with photos.
+code hard to read, with pictures.
 
 ## What it reads
 
@@ -202,9 +202,9 @@ private ways to write to us.
 ## License and maintainers
 
 Maintained by **Thibaut Mélen & Nicolas Cella** for [QR Code AI](https://qrcode-ai.com/en-US), a product of
-**SuperNovae Studio**. The skill 0.2.10 is under the [MIT License](LICENSE); ClawHub
-shows `MIT-0` in the header of its listings. The engine 0.14.2, installed
-separately, is `MIT AND Apache-2.0` and ships its own license files and the GS1
+**SuperNovae Studio**. The skill 0.2.11 is under the [MIT License](LICENSE); ClawHub
+shows `MIT-0` in the header of its listings. The engine 0.15.0, installed
+separately, is `MIT AND Apache-2.0 AND ISC` and ships its own license files and the GS1
 `NOTICE`. Older versions keep the license they were published with.
 
 <!-- qrscan-source-license:v1 -->
