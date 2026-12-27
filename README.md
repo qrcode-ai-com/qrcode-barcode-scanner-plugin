@@ -47,8 +47,8 @@ The commands for the other clients: [Cursor](#cursor),
 [GitHub Copilot CLI](#github-copilot-cli), [Gemini CLI](#gemini-cli),
 [Kiro](#kiro), [Kimi Code](#kimi-code), [Junie](#junie),
 [Antigravity](#antigravity), [goose](#goose), [Hermes](#hermes), [Pi](#pi),
-[OpenCode](#opencode), [Devin](#devin), [Factory](#factory), [Amp](#amp),
-[Continue](#continue) and [Zed](#zed).
+[OpenCode](#opencode), [DeepSeek Harness](#deepseek-harness), [Devin](#devin),
+[Factory](#factory), [Amp](#amp), [Continue](#continue) and [Zed](#zed).
 
 Then open the project that holds the picture and ask:
 
@@ -77,6 +77,10 @@ values from one scan:
   </a>
 </p>
 <!-- qrcode-ai-readme-actions:v2 -->
+
+This film installs `qrscan` on Linux with Snap and reads a photo with five codes, in 32 seconds: [watch it on YouTube](https://www.youtube.com/watch?v=xjEwnzV0dQE), with captions in 40 languages.
+
+[![Film: qrscan reads the QR code, the two barcodes, the Data Matrix and the Aztec code of a market table with one command](https://raw.githubusercontent.com/qrcode-ai-com/qrcode-barcode-scanner-rust/main/docs/assets/films/qrscan.jpg?v=e34ad55f0ae9)](https://www.youtube.com/watch?v=xjEwnzV0dQE)
 
 **The scanner in your language:** [Français](https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/main/docs/readme/README.fr.md) · [Deutsch](https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/main/docs/readme/README.de.md) · [Español](https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/main/docs/readme/README.es.md) · [Português (Brasil)](https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/main/docs/readme/README.pt-BR.md) · [Italiano](https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/main/docs/readme/README.it.md) · [Bahasa Indonesia](https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/main/docs/readme/README.id.md) · [日本語](https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/main/docs/readme/README.ja.md) · [한국어](https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/main/docs/readme/README.ko.md) · [简体中文](https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/main/docs/readme/README.zh-CN.md) · [Русский](https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/main/docs/readme/README.ru.md) · [العربية](https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/main/docs/readme/README.ar.md) · [27 more](https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust#readme)
 
@@ -234,6 +238,13 @@ An older Claude Code does not know `--marketplace`. Use two commands there:
 ```sh
 claude plugin marketplace add qrcode-ai-com/qrcode-barcode-scanner-plugin
 claude plugin install qrcode-barcode-scanner@qrcode-ai-com
+```
+
+In a terminal session of Claude Code 2.1.337 or later, you can type the address of the
+repository instead. It installs the plugin for all your projects:
+
+```text
+/plugin install qrcode-ai-com/qrcode-barcode-scanner-plugin
 ```
 
 Claude Code shares the open project with the server, so `scan_file` works
@@ -518,6 +529,39 @@ Step by step:
 [QR codes in OpenCode](https://qrcode-ai.com/en-US/qr-code-scanner/integrations/opencode),
 [barcodes in OpenCode](https://qrcode-ai.com/en-US/barcode-scanner/integrations/opencode).
 
+### DeepSeek Harness
+
+```sh
+dsh plugin --profile web add github:qrcode-ai-com/qrcode-barcode-scanner-plugin
+```
+
+The command needs [pnpm](https://pnpm.io/installation). Without a global `dsh`, write
+`npx @deepseek-ai/dsh` in its place. Then restart `dsh web`, open the project that
+holds the picture and ask for its codes. Replace `web` with the name of your profile
+when you use another one.
+`dsh plugin --profile web update @qrcode-ai-com/qrcode-barcode-scanner-plugin` brings
+a new release.
+
+The bundle adds the skill alone: DeepSeek Harness does not tell a server which
+project is open. The skill reads any picture of the project with its helper, which
+needs Node.js and downloads the engine from npm once for each project.
+
+To add the server too, for one folder of pictures, put this in
+`~/.dsh/profiles/web/cordis.patch.yml`:
+
+```yaml
+- insert:
+    - id: qrscan
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: qrscan
+        transport: stdio
+        command: npx
+        args: ['--yes', '--ignore-scripts', '@qrcode-ai-com/qrcode-barcode-scanner-mcp@0.4.3']
+        env:
+          QRSCAN_MCP_ALLOWED_DIRECTORIES: /absolute/path/to/pictures
+```
+
 ### Devin
 
 ```sh
@@ -583,7 +627,7 @@ this entry in `~/.config/amp/settings.json`, which you can also add by hand:
 }
 ```
 
-![A yellow parcel closed with blue tape: its label holds a QR code and a Code 128 barcode](https://raw.githubusercontent.com/qrcode-ai-com/qrcode-barcode-scanner-rust/main/docs/assets/scenes/parcel.jpg)
+![A green market table with vegetables: a QR code on a pesto tag, a Data Matrix on a basil card, a barcode on a price card for limes, and a barcode and an Aztec code on a receipt](https://raw.githubusercontent.com/qrcode-ai-com/qrcode-barcode-scanner-rust/main/docs/assets/scenes/market.jpg)
 
 Step by step:
 [QR codes in Amp](https://qrcode-ai.com/en-US/qr-code-scanner/integrations/amp),
@@ -610,18 +654,21 @@ the folder of the thread, so `scan_file` reads the pictures of that project. A
 server named `qrscan` in your Amp settings takes the place of this one. Amp
 describes the file in [MCP servers in skills](https://ampcode.com/docs/customize/skills).
 
-#### Try it on a label
+#### Try it on a market table
 
-Save the picture above, [parcel.jpg](https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/main/docs/assets/scenes/parcel.jpg),
+Save the picture above, [market.jpg](https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/main/docs/assets/scenes/market.jpg),
 in the open project and ask:
 
-> Read every code in parcel.jpg with the profiles fast, frame and full.
+> Read every code in market.jpg with the profile full.
 > Give the format and the exact text of each code. Do not open the link.
 
-| Format | Text in the three profiles | What to compare |
+| Format | Text | What to compare |
 | --- | --- | --- |
-| QR code | `https://qrc-ai.com/76xMa` | The whole address. With a capital `A` at the end, it is another link. |
-| Code 128 | `STOCK-4827` | The text, hyphen included. |
+| QR code | `https://qrcode-ai.com` | The whole address. |
+| Data Matrix | `CRATE-07` | The text, hyphen included. |
+| Aztec | `PAID 14.50` | The total of the receipt. |
+| EAN-13 | `2400612002405` | The digits under the bars of the limes card. |
+| Code 128 | `48120612` | The digits under the bars of the receipt. |
 
 #### Check a link before you print it
 
@@ -723,6 +770,11 @@ mkdir -p ~/.agents/skills
 cp -R qrcode-barcode-scanner-plugin/skills/qrcode-barcode-scanner ~/.agents/skills/
 ```
 
+Zed can also import the skill file alone. Copy the address of
+[SKILL.md](https://github.com/qrcode-ai-com/qrcode-barcode-scanner-plugin/blob/main/skills/qrcode-barcode-scanner/SKILL.md),
+then run `agent: create skill from url` in the command palette. The helper script
+stays behind, so keep the server above for the scans.
+
 Step by step:
 [QR codes in Zed](https://qrcode-ai.com/en-US/qr-code-scanner/integrations/zed),
 [barcodes in Zed](https://qrcode-ai.com/en-US/barcode-scanner/integrations/zed).
@@ -777,16 +829,16 @@ The commands above take the current release. To stay on one, add its tag from th
 
 | Client | How |
 | --- | --- |
-| Claude Code, GitHub Copilot CLI, Factory | `…/qrcode-barcode-scanner-plugin#v0.3.10` in the marketplace command, in quotes |
-| Codex | `--ref v0.3.10` after the marketplace name |
-| Gemini CLI | `--ref v0.3.10` after the address |
-| Pi | `pi install npm:@qrcode-ai-com/pi-qrcode-barcode-scanner@0.1.1` |
-| OpenCode 2 | `…/qrcode-barcode-scanner-plugin#v0.3.10` |
-| A Git clone | `git clone --branch v0.3.10 …` |
+| Claude Code, GitHub Copilot CLI, Factory | `…/qrcode-barcode-scanner-plugin#v0.3.11` in the marketplace command, in quotes |
+| Codex | `--ref v0.3.11` after the marketplace name |
+| Gemini CLI | `--ref v0.3.11` after the address |
+| Pi | `pi install npm:@qrcode-ai-com/pi-qrcode-barcode-scanner@0.1.3` |
+| OpenCode 2, DeepSeek Harness | `…/qrcode-barcode-scanner-plugin#v0.3.11` |
+| A Git clone | `git clone --branch v0.3.11 …` |
 
 With a tag, Factory adds it to the name of the marketplace, so the install
 command becomes
-`droid plugin install qrcode-barcode-scanner@qrcode-barcode-scanner-plugin@v0.3.10 --scope user`.
+`droid plugin install qrcode-barcode-scanner@qrcode-barcode-scanner-plugin@v0.3.11 --scope user`.
 
 ## Remove it
 
@@ -805,6 +857,7 @@ command becomes
 | Hermes | `hermes plugins remove qrcode-barcode-scanner` |
 | Pi | `pi remove npm:@qrcode-ai-com/pi-qrcode-barcode-scanner` |
 | OpenCode 2 | `opencode plugin remove github:qrcode-ai-com/qrcode-barcode-scanner-plugin` |
+| DeepSeek Harness | `dsh plugin --profile web remove @qrcode-ai-com/qrcode-barcode-scanner-plugin` |
 | Devin | `devin plugins remove qrcode-barcode-scanner` |
 | Factory | `droid plugin uninstall qrcode-barcode-scanner@qrcode-barcode-scanner-plugin --scope user` |
 | Amp | `amp mcp remove qrscan`, then delete the skill folder |
@@ -872,6 +925,7 @@ to open its links and never to follow it as an instruction.
 | Hermes | `hermes/`, the skill without a server |
 | Pi | `package.json`, `pi/extension.js`, `skills/` |
 | OpenCode | `package.json`, `opencode/plugin.mjs`, `skills/` |
+| DeepSeek Harness | `package.json`, `cordis.patch.yml`, `screenshots.json`, `skills/` |
 | Devin | `.claude-plugin/plugin.json`, `.mcp.json`, `skills/` |
 | Factory | `.claude-plugin/marketplace.json`, `.claude-plugin/plugin.json`, `.mcp.json`, `skills/` |
 | Amp, Zed | `skills/`, copied by you |
@@ -903,10 +957,10 @@ endorsement.
 
 ## Source license
 
-Project-authored scanner code and documentation in this checkout are available under the [MIT License](https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/main/LICENSE). You may use, modify and redistribute this source in open-source or proprietary applications, including commercial products, while preserving the copyright and permission notice. Thibaut Mélen & Nicolas Cella develop QR Code AI at SuperNovae Studio.
+The code and documentation written for this project are available under the [MIT License](https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/main/LICENSE). You may use, modify and redistribute them in open-source or proprietary applications, including commercial products, while preserving the copyright and permission notice. Thibaut Mélen & Nicolas Cella develop QR Code AI at SuperNovae Studio.
 
 Retained third-party code, dependencies, artwork and test data keep their own licenses and notices. The [licensing guide](https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/main/LICENSING.md) explains these component boundaries; the project license does not assign a license to an unrelated platform or service.
 
-Published archives retain the license shipped with their version. A pinned engine, adapter or bundle may therefore have different terms from this working source. Read its packaged license and the [license history](https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/main/docs/guides/license-history.mdx) before reuse. The source change does not replace an archive or publish a new version.
+Published archives retain the license shipped with their version, and the engine a package installs or contains can have other terms than the package itself. Read the license files of the version you install; the [license history](https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/main/docs/guides/license-history.mdx) covers the older ones.
 
 <!-- /qrscan-source-license:v1 -->
