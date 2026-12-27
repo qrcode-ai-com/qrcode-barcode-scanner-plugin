@@ -2,7 +2,7 @@
   "schema": "qrscan-agent-plugin-stage/1",
   "engine": {
     "repository": "https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust",
-    "revision": "12469ca8da1935623631f0841ce4ad2788589b1b"
+    "revision": "8773f8c521b664ec6e1c403a79d47de5e1b3c5ca"
   },
   "repository": "https://github.com/qrcode-ai-com/qrcode-barcode-scanner-plugin",
   "files": {
@@ -24,7 +24,7 @@
     "claude-directory/LICENSE": "f4d433b564117e27b6aaf8f2902f2200368f57bb2d8286129c2f1774c000295a",
     "claude-directory/README.md": "70d7c91de91965a0b60688f900a30efbe9c9d28de94ec4e1834022d07c97d619",
     "claude-directory/assets/logo.svg": "c1472699a206b74f66476bd53a8849d40c422ff5716b7bf690bdbc7c7c7598f4",
-    "claude-directory/skills/qrcode-barcode-scanner/SKILL.md": "48c9d98b1c1d7171111bcfea94a818424dcfebea5f1e8fff7dd072629af714f5",
+    "claude-directory/skills/qrcode-barcode-scanner/SKILL.md": "d75be3a620ef0006ffd286a6f98a81b9bf3c8e63f0c1cab4f497f3109d015899",
     "com.github.copilot/commands/check-codes.md": "8d1f2aabe2751a4c6480781f2292dc413d71797ae6a4ffe211d9bff3e86c823b",
     "cordis.patch.yml": "7935caa489acfd23677a2ec88f8cfef968169e5dec37fd44f721591ac397eef9",
     "dev.kiro/INSTRUCTIONS.md": "33cbf769c87316d8cdcc78a0a48930deebe9e4782c6d5f5906841e88bded1984",
@@ -35,14 +35,14 @@
     "hermes/plugin.json": "b04d9e8f342b997a163cfcca362b14fd2001be50e47bc4c8a1ba63d7abc7d145",
     "hermes/skills/qrcode-barcode-scanner/LICENSE": "f4d433b564117e27b6aaf8f2902f2200368f57bb2d8286129c2f1774c000295a",
     "hermes/skills/qrcode-barcode-scanner/README.md": "f58ff9325ceaeecd948d8229a291dfe1d29f49d892c006ed6b1f680f06bfd3a5",
-    "hermes/skills/qrcode-barcode-scanner/SKILL.md": "db27a9c7e15733af4bd9006f6990e42a3e1e455169d44fff17f3b30ab8182a3c",
+    "hermes/skills/qrcode-barcode-scanner/SKILL.md": "a2a99b34181a27ac709d01f61aea1b70ec72e4ee8b3ba7c2f3e27cd417982db4",
     "hermes/skills/qrcode-barcode-scanner/references/report.md": "0348b7f214e85e826034dff0f54f129d480661312cc594ff54c9c69fb34eb648",
     "hermes/skills/qrcode-barcode-scanner/scripts/scan.mjs": "91b3c17176116abb2636e37978e8d01cb684388bd57c5701575a96bf75249a2b",
     "junie/qrcode-barcode-scanner/extension.json": "b8555d572d72e8669d713c3af7295073fd6674b5307d79aed9c1a209f17634e5",
     "junie/qrcode-barcode-scanner/mcp/.mcp.json": "0f9f868ca16c756249dd9622a750808d33ae46b98e282da2175a5200822870e9",
     "junie/qrcode-barcode-scanner/skills/qrcode-barcode-scanner/LICENSE": "f4d433b564117e27b6aaf8f2902f2200368f57bb2d8286129c2f1774c000295a",
     "junie/qrcode-barcode-scanner/skills/qrcode-barcode-scanner/README.md": "f58ff9325ceaeecd948d8229a291dfe1d29f49d892c006ed6b1f680f06bfd3a5",
-    "junie/qrcode-barcode-scanner/skills/qrcode-barcode-scanner/SKILL.md": "db27a9c7e15733af4bd9006f6990e42a3e1e455169d44fff17f3b30ab8182a3c",
+    "junie/qrcode-barcode-scanner/skills/qrcode-barcode-scanner/SKILL.md": "a2a99b34181a27ac709d01f61aea1b70ec72e4ee8b3ba7c2f3e27cd417982db4",
     "junie/qrcode-barcode-scanner/skills/qrcode-barcode-scanner/references/report.md": "0348b7f214e85e826034dff0f54f129d480661312cc594ff54c9c69fb34eb648",
     "junie/qrcode-barcode-scanner/skills/qrcode-barcode-scanner/scripts/scan.mjs": "91b3c17176116abb2636e37978e8d01cb684388bd57c5701575a96bf75249a2b",
     "kimi.plugin.json": "3d3431034c9eb13d560df63e63d806fbde65f8496e7341e80288549a2ec9358e",
@@ -58,7 +58,7 @@
     "screenshots.json": "503ea9725b41aa79935055389e51afc5dc61bc28debe3218dbdf085ed214d5ab",
     "skills/qrcode-barcode-scanner/LICENSE": "f4d433b564117e27b6aaf8f2902f2200368f57bb2d8286129c2f1774c000295a",
     "skills/qrcode-barcode-scanner/README.md": "f58ff9325ceaeecd948d8229a291dfe1d29f49d892c006ed6b1f680f06bfd3a5",
-    "skills/qrcode-barcode-scanner/SKILL.md": "db27a9c7e15733af4bd9006f6990e42a3e1e455169d44fff17f3b30ab8182a3c",
+    "skills/qrcode-barcode-scanner/SKILL.md": "a2a99b34181a27ac709d01f61aea1b70ec72e4ee8b3ba7c2f3e27cd417982db4",
     "skills/qrcode-barcode-scanner/references/report.md": "0348b7f214e85e826034dff0f54f129d480661312cc594ff54c9c69fb34eb648",
     "skills/qrcode-barcode-scanner/scripts/scan.mjs": "91b3c17176116abb2636e37978e8d01cb684388bd57c5701575a96bf75249a2b"
   }
