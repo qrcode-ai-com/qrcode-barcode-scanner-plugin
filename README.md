@@ -168,9 +168,9 @@ and a stock number with the
 
 | Part | Version | What it does |
 | --- | --- | --- |
-| MCP server `qrscan` | 0.4.3 | `scan_file` reads a picture by its path. `scan_image` reads picture bytes a program already holds. |
-| Skill `qrcode-barcode-scanner` | 0.2.11 | Tells the agent when to scan, how to report a value exactly and what to do when nothing is read. Its helper scans a file when the server is not available. |
-| Scanner engine | 0.15.0 | Decodes the picture. The server brings its own copy from npm. The helper of the skill uses 0.15.0. |
+| MCP server `qrscan` | 0.4.4 | `scan_file` reads a picture by its path. `scan_image` reads picture bytes a program already holds. |
+| Skill `qrcode-barcode-scanner` | 0.2.12 | Tells the agent when to scan, how to report a value exactly and what to do when nothing is read. Its helper scans a file when the server is not available. |
+| Scanner engine | 0.16.0 | Decodes the picture. The server brings its own copy from npm. The helper of the skill uses 0.16.0. |
 
 By default `scan_file` reads pictures in the project that is open in your
 client, and nothing outside it. It never reads your home folder itself, its
@@ -186,7 +186,7 @@ show the steps for each client with pictures.
 Every client starts the same command:
 
 ```sh
-npx --yes --ignore-scripts @qrcode-ai-com/qrcode-barcode-scanner-mcp@0.4.3
+npx --yes --ignore-scripts @qrcode-ai-com/qrcode-barcode-scanner-mcp@0.4.4
 ```
 
 The first start downloads the server and its engine from npm, about 17 MB once
@@ -198,11 +198,11 @@ Some clients stop waiting after ten seconds. To download everything before you
 open the client, run this once:
 
 ```sh
-npx --yes --ignore-scripts @qrcode-ai-com/qrcode-barcode-scanner-mcp@0.4.3 --version
+npx --yes --ignore-scripts @qrcode-ai-com/qrcode-barcode-scanner-mcp@0.4.4 --version
 ```
 
 ```text
-qrscan-mcp 0.4.3, scanner engine 0.15.0
+qrscan-mcp 0.4.4, scanner engine 0.16.0
 ```
 
 The [server's page](https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/main/integrations/mcp/README.md#make-the-first-start-fast)
@@ -265,7 +265,7 @@ helper of the skill. To let `scan_file` read the open project, add the server
 yourself. It takes the place of the plugin's copy:
 
 ```sh
-codex mcp add qrscan -- npx --yes --ignore-scripts @qrcode-ai-com/qrcode-barcode-scanner-mcp@0.4.3
+codex mcp add qrscan -- npx --yes --ignore-scripts @qrcode-ai-com/qrcode-barcode-scanner-mcp@0.4.4
 ```
 
 Step by step:
@@ -285,18 +285,18 @@ Run **Developer: Reload Window**, then open **Customize**: the plugin shows one 
 and the server `qrscan`.
 
 To add the server without the skill, open
-[the install link for Cursor](https://cursor.com/install-mcp?name=qrscan&config=eyJjb21tYW5kIjoibnB4IiwiYXJncyI6WyItLXllcyIsIi0taWdub3JlLXNjcmlwdHMiLCJAcXJjb2RlLWFpLWNvbS9xcmNvZGUtYmFyY29kZS1zY2FubmVyLW1jcEAwLjQuMyJdfQ%3D%3D).
+[the install link for Cursor](https://cursor.com/install-mcp?name=qrscan&config=eyJjb21tYW5kIjoibnB4IiwiYXJncyI6WyItLXllcyIsIi0taWdub3JlLXNjcmlwdHMiLCJAcXJjb2RlLWFpLWNvbS9xcmNvZGUtYmFyY29kZS1zY2FubmVyLW1jcEAwLjQuNCJdfQ%3D%3D).
 Cursor shows the command and asks before it adds anything. The same link for
 the address bar of a browser:
 
 ```text
-cursor://anysphere.cursor-deeplink/mcp/install?name=qrscan&config=eyJjb21tYW5kIjoibnB4IiwiYXJncyI6WyItLXllcyIsIi0taWdub3JlLXNjcmlwdHMiLCJAcXJjb2RlLWFpLWNvbS9xcmNvZGUtYmFyY29kZS1zY2FubmVyLW1jcEAwLjQuMyJdfQ==
+cursor://anysphere.cursor-deeplink/mcp/install?name=qrscan&config=eyJjb21tYW5kIjoibnB4IiwiYXJncyI6WyItLXllcyIsIi0taWdub3JlLXNjcmlwdHMiLCJAcXJjb2RlLWFpLWNvbS9xcmNvZGUtYmFyY29kZS1zY2FubmVyLW1jcEAwLjQuNCJdfQ==
 ```
 
 Both links carry this configuration:
 
 ```json
-{"command":"npx","args":["--yes","--ignore-scripts","@qrcode-ai-com/qrcode-barcode-scanner-mcp@0.4.3"]}
+{"command":"npx","args":["--yes","--ignore-scripts","@qrcode-ai-com/qrcode-barcode-scanner-mcp@0.4.4"]}
 ```
 
 The plugin is also listed in the community directory, the
@@ -421,7 +421,7 @@ session `/mcp` shows the server and `/qrcode-barcode-scanner` starts the skill. 
 read a folder outside the open project, name it in a server of your own:
 
 ```sh
-agy mcp add -e QRSCAN_MCP_ALLOWED_DIRECTORIES=/absolute/path/to/pictures qrscan -- npx --yes --ignore-scripts @qrcode-ai-com/qrcode-barcode-scanner-mcp@0.4.3
+agy mcp add -e QRSCAN_MCP_ALLOWED_DIRECTORIES=/absolute/path/to/pictures qrscan -- npx --yes --ignore-scripts @qrcode-ai-com/qrcode-barcode-scanner-mcp@0.4.4
 ```
 
 Remote Agents, the cloud sessions of Antigravity, do not start a server that runs on your computer:
@@ -462,11 +462,11 @@ To add the server without the plugin, open this link in a browser with goose
 Desktop installed:
 
 ```text
-goose://extension?cmd=npx&arg=--yes&arg=--ignore-scripts&arg=%40qrcode-ai-com%2Fqrcode-barcode-scanner-mcp%400.4.3&id=qrscan&name=QR%20Code%20%26%20Barcode%20Scanner&description=QR%20code%20scanner%20and%20barcode%20scanner%20for%20images%20on%20your%20computer
+goose://extension?cmd=npx&arg=--yes&arg=--ignore-scripts&arg=%40qrcode-ai-com%2Fqrcode-barcode-scanner-mcp%400.4.4&id=qrscan&name=QR%20Code%20%26%20Barcode%20Scanner&description=QR%20code%20scanner%20and%20barcode%20scanner%20for%20images%20on%20your%20computer
 ```
 
 For one session, use
-`goose session --with-extension "npx --yes --ignore-scripts @qrcode-ai-com/qrcode-barcode-scanner-mcp@0.4.3"`.
+`goose session --with-extension "npx --yes --ignore-scripts @qrcode-ai-com/qrcode-barcode-scanner-mcp@0.4.4"`.
 
 Step by step:
 [QR codes in goose](https://qrcode-ai.com/en-US/qr-code-scanner/integrations/goose),
@@ -557,7 +557,7 @@ To add the server too, for one folder of pictures, put this in
         serverName: qrscan
         transport: stdio
         command: npx
-        args: ['--yes', '--ignore-scripts', '@qrcode-ai-com/qrcode-barcode-scanner-mcp@0.4.3']
+        args: ['--yes', '--ignore-scripts', '@qrcode-ai-com/qrcode-barcode-scanner-mcp@0.4.4']
         env:
           QRSCAN_MCP_ALLOWED_DIRECTORIES: /absolute/path/to/pictures
 ```
@@ -604,7 +604,7 @@ match a product label with a row of your stock file. One picture can hold both.
 Add the server, then copy the skill:
 
 ```sh
-amp mcp add qrscan -- npx --yes --ignore-scripts @qrcode-ai-com/qrcode-barcode-scanner-mcp@0.4.3
+amp mcp add qrscan -- npx --yes --ignore-scripts @qrcode-ai-com/qrcode-barcode-scanner-mcp@0.4.4
 ```
 
 ```sh
@@ -621,7 +621,7 @@ this entry in `~/.config/amp/settings.json`, which you can also add by hand:
   "amp.mcpServers": {
     "qrscan": {
       "command": "npx",
-      "args": ["--yes", "--ignore-scripts", "@qrcode-ai-com/qrcode-barcode-scanner-mcp@0.4.3"]
+      "args": ["--yes", "--ignore-scripts", "@qrcode-ai-com/qrcode-barcode-scanner-mcp@0.4.4"]
     }
   }
 }
@@ -643,7 +643,7 @@ copy the skill, and save this as
 {
   "qrscan": {
     "command": "npx",
-    "args": ["--yes", "--ignore-scripts", "@qrcode-ai-com/qrcode-barcode-scanner-mcp@0.4.3"],
+    "args": ["--yes", "--ignore-scripts", "@qrcode-ai-com/qrcode-barcode-scanner-mcp@0.4.4"],
     "includeTools": ["scan_file", "scan_image"]
   }
 }
@@ -720,7 +720,7 @@ workspace for the editor extension:
 
 ```yaml
 name: QR Code and Barcode Scanner
-version: 0.4.3
+version: 0.4.4
 schema: v1
 mcpServers:
   - name: qrscan
@@ -729,7 +729,7 @@ mcpServers:
     args:
       - --yes
       - --ignore-scripts
-      - "@qrcode-ai-com/qrcode-barcode-scanner-mcp@0.4.3"
+      - "@qrcode-ai-com/qrcode-barcode-scanner-mcp@0.4.4"
     env:
       QRSCAN_MCP_ALLOWED_DIRECTORIES: /absolute/path/to/pictures
     connectionTimeout: 60000
@@ -752,7 +752,7 @@ there:
   "context_servers": {
     "qrscan": {
       "command": "npx",
-      "args": ["--yes", "--ignore-scripts", "@qrcode-ai-com/qrcode-barcode-scanner-mcp@0.4.3"]
+      "args": ["--yes", "--ignore-scripts", "@qrcode-ai-com/qrcode-barcode-scanner-mcp@0.4.4"]
     }
   }
 }
@@ -816,7 +816,7 @@ When a client has no MCP server, the skill scans with a small Node.js program.
 It uses an engine you install once in your project:
 
 ```sh
-npm install --prefix .qrcode-barcode-scanner-runtime --ignore-scripts --no-audit --no-fund --save-exact @qrcode-ai-com/qrcode-barcode-scanner@0.15.0
+npm install --prefix .qrcode-barcode-scanner-runtime --ignore-scripts --no-audit --no-fund --save-exact @qrcode-ai-com/qrcode-barcode-scanner@0.16.0
 ```
 
 The agent finds the exact commands in
@@ -829,16 +829,16 @@ The commands above take the current release. To stay on one, add its tag from th
 
 | Client | How |
 | --- | --- |
-| Claude Code, GitHub Copilot CLI, Factory | `…/qrcode-barcode-scanner-plugin#v0.3.11` in the marketplace command, in quotes |
-| Codex | `--ref v0.3.11` after the marketplace name |
-| Gemini CLI | `--ref v0.3.11` after the address |
-| Pi | `pi install npm:@qrcode-ai-com/pi-qrcode-barcode-scanner@0.1.3` |
-| OpenCode 2, DeepSeek Harness | `…/qrcode-barcode-scanner-plugin#v0.3.11` |
-| A Git clone | `git clone --branch v0.3.11 …` |
+| Claude Code, GitHub Copilot CLI, Factory | `…/qrcode-barcode-scanner-plugin#v0.3.12` in the marketplace command, in quotes |
+| Codex | `--ref v0.3.12` after the marketplace name |
+| Gemini CLI | `--ref v0.3.12` after the address |
+| Pi | `pi install npm:@qrcode-ai-com/pi-qrcode-barcode-scanner@0.1.4` |
+| OpenCode 2, DeepSeek Harness | `…/qrcode-barcode-scanner-plugin#v0.3.12` |
+| A Git clone | `git clone --branch v0.3.12 …` |
 
 With a tag, Factory adds it to the name of the marketplace, so the install
 command becomes
-`droid plugin install qrcode-barcode-scanner@qrcode-barcode-scanner-plugin@v0.3.11 --scope user`.
+`droid plugin install qrcode-barcode-scanner@qrcode-barcode-scanner-plugin@v0.3.12 --scope user`.
 
 ## Remove it
 
